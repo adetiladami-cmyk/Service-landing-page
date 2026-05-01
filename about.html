@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css"
+</head>
+
+<body>
+    <!------------- Header ------------>
+    <header class="header">
+        <a href="#"><img src="new logo.jpg" alt="logo"></a>
+      <div class="navMenu" id="navMenu">
+          <i class='bx bx-window-close' onclick="closeMenu()"></i>
+         <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+         </ul>
+      </div>
+      <i class='bx bx-menu' onclick="openMenu()"></i>
+    </header>
+    
+    <!-------- Sub Header Session -------->
+    <section class="sub-header" id="sub-header">
+        <h1>About <span>me</span></h1>
+    </section>
+    
+
+    
+    <!-----------About session ---------->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="about image.png    " alt="">
+        </div>
+        <div class="about-text">
+            
+            <h4><span>I'm a</span> Coding Technician</h4>
+            <p>I am a dedicated coding technician with a strong passion for technology and problem-solving. I specialize in writing, testing, and maintaining code to ensure systems run efficiently and reliably. With a solid understanding of programming languages and software development principles, I enjoy turning ideas into functional digital solutions.<br><br>
+I pay close attention to detail and take pride in debugging and optimizing code to improve performance. I am constantly learning and adapting to new technologies to stay current in the fast-evolving tech world. My goal is to contribute to innovative projects while continuously developing my technical skills and delivering high-quality results.</p><br><br>
+
+           <a href="mailto:adetiladami@gmail.com" class="btn">Let's Talk</a>
+        </div>
+        
+    </section>
+    
+    <section class="others" id="others">
+        <div class="sub-text-title">
+            <h2>Why <span>Me</span></h2>
+        </div>
+        <div class="others-img">
+            <img src="new logo.jpg" alt="">
+            <span class="circle-spin"></span>
+        </div>
+        <div class="others-text">
+            <h3><span>As</span> a Coding Technician & a Web Developer trainee</h3><br>
+            <p>
+            - Developing foundational skills in frontend and backend web development <br><br>
+            - Writing, testing, and debugging code for efficient performance <br><br>
+            - Building responsive and user-friendly web interfaces
+            </p>
+        </div>
+        <div>
+            <a href="https://wa.me/+2348156383162" class="btn">Hire Me</a>
+        </div>
+    </section>
+    
+  
+    
+    
+    <!---------- Footer --------->
+    <footer class="footer">
+         <div class="attribution">
+            <p>Design with <i class='bx bx-heart'></i> by Deecode</p>
+        </div>
+        <div class="move-up">
+            <a href="#sub-header"><i class='bx bx-up-arrow-alt' ></i></a>
+        </div>
+    </footer>
+    
+    <!------ JS for toogle menu ------>
+    <script>
+        var navMenu = document.getElementById("navMenu");
+        
+        function openMenu() {
+            navMenu.style.right = "0";
+        }
+        
+        function closeMenu() {
+            navMenu.style.right = "-200px";
+        }
+    </script>
+    
+</body>
+</html>

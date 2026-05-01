@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css"
+</head>
+
+<body>
+    <!------------- Header ------------>
+    <header class="header">
+        <a href="#"><img src="new logo.jpg" alt="logo"></a>
+      <div class="navMenu" id="navMenu">
+          <i class='bx bx-window-close' onclick="closeMenu()"></i>
+         <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+         </ul>
+      </div>
+      <i class='bx bx-menu' onclick="openMenu()"></i>
+    </header>
+    
+    <!-------- Sub Header Session -------->
+    <section class="sub-header" id="sub-header">
+        <h1>My <span>Services</span></h1>
+    </section>
+    
+
+      <!--------- Services session-------->
+    <section class="services" id="services">
+        <div class="text-title">
+            <h2>What I <span>Do?</span></h2>
+        </div>
+        <div class="services-content">
+            <div class="box">
+                <div class="icons=""">
+                    <i class="bx bx-code"></i>
+                </div>
+                <h3>Frontend Development</h3>
+                <p>I offer professional frontend development services focused on creating visually appealing, responsive, and user-friendly interfaces. I specialize in building modern websites that provide smooth user experiences across all devices, from mobile phones to desktops.</p>
+               <a href="" class="btn">Start a Project</a>
+            </div>
+             <div class="box">
+                <div class="icons=""">
+                    <i class="bx bx-devices"></i>
+                </div>
+                <h3>UI/UX Design</h3>
+                <p>I provide UI/UX design services focused on creating intuitive, engaging, and user-centered digital experiences. I design interfaces that are not only visually appealing but also easy to navigate, ensuring users can interact with products smoothly and efficiently.</p>
+               <a href="" class="btn">Start a Project</a>
+            </div>
+             <div class="box">
+                <div class="icons=""">
+                    <i class="bx bx-pen"></i>
+                </div>
+                <h3>Graphics Design</h3>
+                <p>I offer creative graphics design services that bring ideas to life through visually compelling content. From logos and branding materials to social media designs and marketing visuals, I focus on delivering designs that communicate clearly and leave a lasting impression.</p>
+               <a href="" class="btn">Start a Project</a>
+            </div>
+        </div>
+        
+    </section>
+    
+    <section class="others">
+        <div class="sub-text-title">
+            <h2>Other <span>Services</span></h2>
+        </div>
+        <div class="others-img">
+            <img src="space.jpg" alt="">
+            <span class="circle-spin"></span>
+        </div>
+        <div class="others-text">
+            <h3><span>Web Development</span> Training</h3><br>
+            <p>
+            - Developing foundational skills in frontend and backend web development <br><br>
+            - Writing, testing, and debugging code for efficient performance <br><br>
+            - Building responsive and user-friendly web interfaces
+            </p>
+        </div>
+        <div>
+            <a href="contact.html" class="btn">Enrol Now</a>
+        </div>
+    </section>
+    
+  
+    
+    
+    <!---------- Footer --------->
+    <footer class="footer">
+         <div class="attribution">
+            <p>Design with <i class='bx bx-heart'></i> by Deecode</p>
+        </div>
+        <div class="move-up">
+            <a href="#sub-header"><i class='bx bx-up-arrow-alt' ></i></a>
+        </div>
+    </footer>
+    
+    <!------ JS for toogle menu ------>
+    <script>
+        var navMenu = document.getElementById("navMenu");
+        
+        function openMenu() {
+            navMenu.style.right = "0";
+        }
+        
+        function closeMenu() {
+            navMenu.style.right = "-200px";
+        }
+    </script>
+    
+</body>
+</html>
